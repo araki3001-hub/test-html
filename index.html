@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heaven's Door — ネットワークエンジニアの知識保管庫</title>
+  <meta name="description" content="Heaven's Door は ITベンダーのネットワークエンジニアが培った知財を蓄積・共有するナレッジプラットフォームです。技術検証、設計パターン、トレーニング資料を集約します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <canvas id="cyberGrid"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Heaven's Door</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="メニュー切替">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">KNOWLEDGE VAULT FOR NETWORK ENGINEERS</div>
+      <h1 class="hero-title">
+        <span class="title-line">Heaven's</span>
+        <span class="title-line title-accent">Door</span>
+      </h1>
+      <p class="hero-subtitle">
+        ITベンダーのネットワークエンジニアが培った<br>
+        知財を蓄積・共有するナレッジプラットフォーム
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="247">0</span>
+          <span class="stat-label">Articles</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="89">0</span>
+          <span class="stat-label">Videos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="34">0</span>
+          <span class="stat-label">Contributors</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="12">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#topics" class="btn btn-primary">ナレッジを探す</a>
+        <a href="#videos" class="btn btn-outline">最新動画を見る</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hex-grid">
+        <div class="hex hex-1"></div>
+        <div class="hex hex-2"></div>
+        <div class="hex hex-3"></div>
+        <div class="hex hex-4"></div>
+        <div class="hex hex-5"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Topics Section -->
+  <section class="section topics-section" id="topics">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// LATEST TOPICS</span>
+        <h2 class="section-title">最新トピック</h2>
+        <p class="section-desc">ネットワーク設計・運用に関する最新の知見とベストプラクティス</p>
+      </div>
+
+      <div class="topic-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="security">Security</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+        <button class="filter-btn" data-filter="automation">Automation</button>
+      </div>
+
+      <div class="topics-grid">
+        <article class="topic-card" data-category="design">
+          <div class="topic-card-header">
+            <span class="topic-tag design">Design</span>
+            <span class="topic-date">2026.05.14</span>
+          </div>
+          <h3 class="topic-title">BGPルートリフレクション設計のベストプラクティス</h3>
+          <p class="topic-excerpt">大規模ネットワークにおけるiBGPフルメッシュの課題を解消するルートリフレクタ設計。冗長構成と階層化のポイントを解説します。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">TK</div>
+              <span>Takeshi K.</span>
+            </div>
+            <span class="topic-read-time">12 min read</span>
+          </div>
+        </article>
+
+        <article class="topic-card" data-category="security">
+          <div class="topic-card-header">
+            <span class="topic-tag security">Security</span>
+            <span class="topic-date">2026.05.12</span>
+          </div>
+          <h3 class="topic-title">ゼロトラストネットワーク設計パターン — SASEアーキテクチャ実践ガイド</h3>
+          <p class="topic-excerpt">従来の境界防御からゼロトラストへの移行。SASE/SSEフレームワークを活用した段階的導入アプローチを紹介。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">YS</div>
+              <span>Yuki S.</span>
+            </div>
+            <span class="topic-read-time">18 min read</span>
+          </div>
+        </article>
+
+        <article class="topic-card" data-category="cloud">
+          <div class="topic-card-header">
+            <span class="topic-tag cloud">Cloud</span>
+            <span class="topic-date">2026.05.10</span>
+          </div>
+          <h3 class="topic-title">AWS Transit Gateway マルチリージョン構成 — 設計と落とし穴</h3>
+          <p class="topic-excerpt">Transit Gatewayを利用したマルチリージョン接続設計。ピアリング、ルーティングドメイン分離、コスト最適化のポイント。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">MH</div>
+              <span>Masato H.</span>
+            </div>
+            <span class="topic-read-time">15 min read</span>
+          </div>
+        </article>
+
+        <article class="topic-card" data-category="design">
+          <div class="topic-card-header">
+            <span class="topic-tag design">Design</span>
+            <span class="topic-date">2026.05.08</span>
+          </div>
+          <h3 class="topic-title">Cisco ACI vs VMware NSX — ファブリック設計比較検証レポート</h3>
+          <p class="topic-excerpt">SDNファブリックの2大ソリューションを実機検証。マルチテナント設計、マイクロセグメンテーション、運用性を比較。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">RN</div>
+              <span>Rina N.</span>
+            </div>
+            <span class="topic-read-time">22 min read</span>
+          </div>
+        </article>
+
+        <article class="topic-card" data-category="automation">
+          <div class="topic-card-header">
+            <span class="topic-tag automation">Automation</span>
+            <span class="topic-date">2026.05.05</span>
+          </div>
+          <h3 class="topic-title">Ansible + Napalm によるネットワーク自動化 CI/CDパイプライン構築</h3>
+          <p class="topic-excerpt">GitOpsベースのネットワーク構成管理。コンフィグのバージョン管理からテスト、デプロイまでの自動化フローを構築。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">KT</div>
+              <span>Kenji T.</span>
+            </div>
+            <span class="topic-read-time">16 min read</span>
+          </div>
+        </article>
+
+        <article class="topic-card" data-category="cloud">
+          <div class="topic-card-header">
+            <span class="topic-tag cloud">Cloud</span>
+            <span class="topic-date">2026.05.03</span>
+          </div>
+          <h3 class="topic-title">SD-WAN導入における課題と解決策 — マルチベンダー環境での実践</h3>
+          <p class="topic-excerpt">SD-WAN導入プロジェクトで直面した課題と解決策。QoS設計、既存WANとの共存、トラフィックステアリングの実践知見。</p>
+          <div class="topic-meta">
+            <div class="topic-author">
+              <div class="author-avatar">AY</div>
+              <span>Akira Y.</span>
+            </div>
+            <span class="topic-read-time">14 min read</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Videos Section -->
+  <section class="section videos-section" id="videos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// LATEST VIDEOS</span>
+        <h2 class="section-title">最新動画</h2>
+        <p class="section-desc">技術解説・デモ・ハンズオンの動画コンテンツ</p>
+      </div>
+
+      <div class="videos-grid">
+        <div class="video-card video-featured">
+          <div class="video-thumbnail">
+            <div class="video-placeholder">
+              <div class="play-btn-large">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                  <polygon points="5,3 19,12 5,21" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="video-overlay-text">
+                <span class="video-duration">45:22</span>
+              </div>
+              <div class="video-bg-pattern">
+                <span>OSPF</span>
+                <span>LSA</span>
+                <span>Type-1</span>
+                <span>Type-2</span>
+                <span>Type-3</span>
+                <span>SPF</span>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <div class="video-badge">NEW</div>
+            <h3 class="video-title">OSPF LSA 深堀り解説 — LSAタイプ別の動作と設計への影響</h3>
+            <p class="video-desc">Type-1からType-7まで、各LSAタイプの生成条件・伝搬範囲・SPF計算への影響を図解。Stub/NSSA設計判断のポイントも解説します。</p>
+            <div class="video-meta">
+              <span>2026.05.15</span>
+              <span>•</span>
+              <span>1.2K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-thumbnail video-thumb-small">
+            <div class="video-placeholder small">
+              <div class="play-btn-small">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <polygon points="5,3 19,12 5,21" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="video-duration">32:10</span>
+              <div class="video-bg-pattern small">
+                <span>K8s</span>
+                <span>CNI</span>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">Kubernetes CNI 徹底比較 — Calico / Cilium / Flannel</h3>
+            <p class="video-desc">主要CNIプラグインの特徴とパフォーマンスを実機検証。eBPFベースのCiliumの優位性を分析。</p>
+            <div class="video-meta">
+              <span>2026.05.11</span>
+              <span>•</span>
+              <span>890 views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-thumbnail video-thumb-small">
+            <div class="video-placeholder small">
+              <div class="play-btn-small">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <polygon points="5,3 19,12 5,21" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="video-duration">28:45</span>
+              <div class="video-bg-pattern small">
+                <span>PKT</span>
+                <span>TCP</span>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">Wireshark パケット解析実践 — TCP再送とウィンドウサイズ問題</h3>
+            <p class="video-desc">実際のキャプチャファイルを使い、TCP性能問題の原因特定手法をハンズオン形式で解説。</p>
+            <div class="video-meta">
+              <span>2026.05.07</span>
+              <span>•</span>
+              <span>1.5K views</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-thumbnail video-thumb-small">
+            <div class="video-placeholder small">
+              <div class="play-btn-small">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <polygon points="5,3 19,12 5,21" fill="currentColor"/>
+                </svg>
+              </div>
+              <span class="video-duration">38:20</span>
+              <div class="video-bg-pattern small">
+                <span>SRv6</span>
+                <span>VPN</span>
+              </div>
+            </div>
+          </div>
+          <div class="video-info">
+            <h3 class="video-title">SRv6入門 — Segment Routingで変わるWAN設計</h3>
+            <p class="video-desc">MPLSからSRv6への進化。Traffic Engineering、VPN、Fast Rerouteの実装パターンを紹介。</p>
+            <div class="video-meta">
+              <span>2026.05.02</span>
+              <span>•</span>
+              <span>670 views</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities Section -->
+  <section class="section activities-section" id="activities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// ACTIVITIES</span>
+        <h2 class="section-title">活動カテゴリ</h2>
+        <p class="section-desc">Heaven's Door が展開する各種活動</p>
+      </div>
+
+      <div class="activities-grid">
+        <a href="#" class="activity-card" id="activity-knowledge-base">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              <line x1="8" y1="7" x2="16" y2="7"/>
+              <line x1="8" y1="11" x2="14" y2="11"/>
+            </svg>
+          </div>
+          <h3>ナレッジベース</h3>
+          <p>設計書テンプレート、設定サンプル、トラブルシューティングガイドを集約。実務で即活用可能なドキュメント群。</p>
+          <span class="activity-count">124 documents</span>
+          <div class="activity-arrow">→</div>
+        </a>
+
+        <a href="#" class="activity-card" id="activity-tech-lab">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+              <polyline points="7 8 10 11 7 14"/>
+              <line x1="12" y1="14" x2="17" y2="14"/>
+            </svg>
+          </div>
+          <h3>技術検証ラボ</h3>
+          <p>最新機器・ソフトウェアの検証結果をレポート。実機ベースの性能評価と構成パターンを蓄積。</p>
+          <span class="activity-count">38 lab reports</span>
+          <div class="activity-arrow">→</div>
+        </a>
+
+        <a href="#" class="activity-card" id="activity-training">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <h3>トレーニング</h3>
+          <p>CCNP/CCIE対策、クラウドネットワーク認定に向けた学習コンテンツとハンズオン教材。</p>
+          <span class="activity-count">89 courses</span>
+          <div class="activity-arrow">→</div>
+        </a>
+
+        <a href="#" class="activity-card" id="activity-community">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>コミュニティ</h3>
+          <p>社内勉強会、LT大会、技術ディスカッションの場。ナレッジ共有と技術交流を促進。</p>
+          <span class="activity-count">Monthly events</span>
+          <div class="activity-arrow">→</div>
+        </a>
+
+        <a href="#" class="activity-card" id="activity-tools">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+              <line x1="14" y1="4" x2="10" y2="20"/>
+            </svg>
+          </div>
+          <h3>ツール & スクリプト</h3>
+          <p>ネットワーク運用を効率化する自作ツール、Pythonスクリプト、Ansible Playbookを公開・共有。</p>
+          <span class="activity-count">56 repositories</span>
+          <div class="activity-arrow">→</div>
+        </a>
+
+        <a href="#" class="activity-card" id="activity-case-study">
+          <div class="activity-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <h3>導入事例</h3>
+          <p>実プロジェクトでの設計・構築・移行事例。成功要因と教訓を匿名化して共有。</p>
+          <span class="activity-count">27 case studies</span>
+          <div class="activity-arrow">→</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text">
+          <span class="section-tag">// ABOUT</span>
+          <h2 class="section-title">Heaven's Door とは</h2>
+          <p>
+            Heaven's Door は、ITベンダーに所属するネットワークエンジニアが日々の業務で得た
+            技術的知見・設計ノウハウ・トラブルシューティングの経験を体系的に蓄積し、
+            チーム全体の技術力底上げを目指すナレッジプラットフォームです。
+          </p>
+          <p>
+            「扉を開ければ、そこに答えがある」— そんな場所を目指して、
+            私たちは日々コンテンツを充実させています。
+          </p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="feature-icon">◆</span>
+              <span>実務ベースの技術記事</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">◆</span>
+              <span>実機検証レポート</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">◆</span>
+              <span>動画チュートリアル</span>
+            </div>
+            <div class="about-feature">
+              <span class="feature-icon">◆</span>
+              <span>オープンソースツール</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title">heavens-door ~ knowledge</span>
+            </div>
+            <div class="terminal-body" id="terminalBody">
+              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">show knowledge-base status</span></div>
+              <div class="terminal-line"><span class="t-output">Knowledge Base: <span class="t-success">ONLINE</span></span></div>
+              <div class="terminal-line"><span class="t-output">Articles: 247 | Videos: 89 | Tools: 56</span></div>
+              <div class="terminal-line"><span class="t-output">Last Updated: 2026-05-15T17:28:00+09:00</span></div>
+              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cmd">show contributors summary</span></div>
+              <div class="terminal-line"><span class="t-output">Active Contributors: 34</span></div>
+              <div class="terminal-line"><span class="t-output">Monthly Contributions: 42</span></div>
+              <div class="terminal-line"><span class="t-prompt">$</span> <span class="t-cursor">_</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">Heaven's Door</span>
+          </div>
+          <p class="footer-desc">ネットワークエンジニアの知識が集まる場所</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Contents</h4>
+          <ul>
+            <li><a href="#topics">最新トピック</a></li>
+            <li><a href="#videos">動画コンテンツ</a></li>
+            <li><a href="#">ナレッジベース</a></li>
+            <li><a href="#">ツール集</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Community</h4>
+          <ul>
+            <li><a href="#">勉強会</a></li>
+            <li><a href="#">Slack</a></li>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">コントリビュートガイド</a></li>
+            <li><a href="#">テンプレート</a></li>
+            <li><a href="#">スタイルガイド</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Heaven's Door — All rights reserved.</p>
+        <p class="footer-tagline">Open the door. Find the answer.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
